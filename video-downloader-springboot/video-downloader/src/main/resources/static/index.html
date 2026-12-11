@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Video Downloader</title><link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <main class="shell">
+    <div class="brand"><span class="logo">▶</span><span>Clip<span class="accent">Save</span></span></div>
+    <section class="hero">
+      <div class="eyebrow">SIMPLE • FAST • PRIVATE</div>
+      <h1>Video downloader</h1>
+      <p class="sub">Save videos you own or have permission to download.</p>
+      <form id="downloadForm">
+        <label for="videoUrl">Video URL</label>
+        <div class="url-row">
+          <input id="videoUrl" type="url" placeholder="https://www.instagram.com/reel/... or https://example.com/video.mp4" required>
+          <button id="downloadBtn" type="submit"><span>↓</span> Download</button>
+        </div>
+        <p class="hint">Unlimited downloads • Source resolution and format preserved</p>
+        <div id="status" class="status" role="status"></div>
+        <div id="preparingPanel" class="progress-panel" hidden>
+          <div class="progress-heading"><span><span class="pulse-dot"></span><strong id="preparingTitle">Preparing your download</strong></span><span id="preparingPercent">0%</span></div>
+          <div class="progress-track indeterminate"><div id="preparingBar" class="progress-fill"></div></div>
+          <div id="preparingMessage" class="progress-detail">Connecting to the source…</div>
+        </div>
+        <div id="downloadPanel" class="progress-panel" hidden>
+          <div class="progress-heading"><span><span class="download-icon">↓</span><strong>Downloading original file</strong></span><span id="downloadPercent">0%</span></div>
+          <div class="progress-track"><div id="downloadBar" class="progress-fill"></div></div>
+          <div class="transfer-details"><span id="downloadedSize">0 B</span><span id="downloadSpeed">0 B/s</span></div>
+        </div>
+      </form>
+      <div class="quality"><div class="quality-icon">ORIGINAL</div><div><b>Source quality</b><small>No resizing or clarity enhancement. The original available format is preserved.</small></div></div>
+    </section>
+    <footer>Use only with content you own or are authorized to save. Private, login-protected, and DRM-controlled media is not supported.</footer>
+  </main>
+  <script src="/app.js"></script>
+</body></html>

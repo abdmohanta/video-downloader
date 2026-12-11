@@ -1,0 +1,4 @@
+com\example\videodownloader\DownloadController$DownloadProgress.class
+com\example\videodownloader\DownloadController.class
+com\example\videodownloader\VideoDownloaderApplication.class
+com\example\videodownloader\DownloadRequest.class
